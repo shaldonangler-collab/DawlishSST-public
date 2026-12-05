@@ -1,13 +1,13 @@
 {
-  "latest_observation": "2026-12-04T14:00:00+00:00",
-  "current_sst": 12.5,
-  "report_date": "2026-12-03",
-  "daily_mean": 12.69,
-  "climatology_mean": 11.35,
-  "anomaly": 1.34,
-  "zscore": 1.41,
+  "latest_observation": "2026-12-05T14:30:00+00:00",
+  "current_sst": 12.7,
+  "report_date": "2026-12-04",
+  "daily_mean": 12.64,
+  "climatology_mean": 11.33,
+  "anomaly": 1.31,
+  "zscore": 1.37,
   "historical_min": 9.73,
-  "historical_max": 13.18,
+  "historical_max": 13.05,
   "percentile": "10th\u201390th",
   "status": "WARM"
 }
